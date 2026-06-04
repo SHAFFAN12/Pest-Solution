@@ -1,0 +1,179 @@
+<style>
+/* ===========================
+   SERVICES SECTION
+=========================== */
+.services-wrapper {
+  background-color: #ffffff;
+  padding: 80px 20px;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  width: 350px;
+  background-color: #fae6e4;
+  /* 500px creates a perfect semi-circle top that scales automatically */
+  border-radius: 500px 500px 0 0; 
+  padding: 15px 15px 90px 15px; /* Extra bottom padding for the decorative wave */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-img-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 30px;
+  background-color: #eaeaea; /* fallback before image loads */
+}
+
+.service-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 16px 0;
+  padding: 0 10px;
+  line-height: 1.3;
+}
+
+.service-text {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #555555;
+  margin: 0 0 24px 0;
+  padding: 0 15px;
+}
+
+.service-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ff1e00;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s ease;
+}
+
+.service-link:hover {
+  color: #cc1800;
+}
+
+.service-card {
+  transition: transform 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.wave-stroke {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.service-card:hover .wave-stroke {
+  opacity: 1;
+}
+
+/* Bottom Decorative SVG Waves */
+.service-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  z-index: 1;
+  /* Fixes a tiny 1px gap issue in some browsers at the very bottom */
+  margin-bottom: -1px; 
+}
+
+.service-wave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .services-wrapper {
+    padding: 50px 20px;
+    gap: 40px;
+  }
+  .service-card {
+    width: 100%;
+    max-width: 400px; /* limits size on tablets/mobile */
+  }
+}
+</style>
+
+<!-- Google Font for Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+<div class="services-wrapper">
+  
+  <!-- Card 1: Bed Bugs -->
+  <div class="service-card">
+    <div class="service-img-wrap">
+      <!-- Replace src with your WordPress image URL -->
+      <img src="../d08089173c9ce533e80f96d660958a2f2b9dc386.jpg" alt="Bed Bugs Expert" />
+    </div>
+    <h3 class="service-title">Bed Bugs (Our Specialty)</h3>
+    <p class="service-text">Heat Treatment Kills All Bed Bug Life Stages In One Day. Safe, No Chemicals, No Resistance. Sleep Tonight.</p>
+    <a href="#" class="service-link">View More</a>
+    <div class="service-wave">
+      <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+        <path d="M 0 20 Q 25 45, 50 20 T 100 20 L 100 41 L 0 41 Z" fill="#ffffff" />
+        <path class="wave-stroke" d="M 0 20 Q 25 45, 50 20 T 100 20" fill="none" stroke="#ff1e00" stroke-width="2.5" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- Card 2: Rodents -->
+  <div class="service-card">
+    <div class="service-img-wrap">
+      <!-- Replace src with your WordPress image URL -->
+      <img src="../d08089173c9ce533e80f96d660958a2f2b9dc386.jpg" alt="Rodent Control" />
+    </div>
+    <h3 class="service-title">Rodents (Mice And Rats)</h3>
+    <p class="service-text">We Trap Rodents Fast And Seal Entry Points. Year-Round Protection. No More Damage Or Disease.</p>
+    <a href="#" class="service-link">View More</a>
+    <div class="service-wave">
+      <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+        <path d="M 0 20 Q 25 45, 50 20 T 100 20 L 100 41 L 0 41 Z" fill="#ffffff" />
+        <path class="wave-stroke" d="M 0 20 Q 25 45, 50 20 T 100 20" fill="none" stroke="#ff1e00" stroke-width="2.5" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- Card 3: Ants -->
+  <div class="service-card">
+    <div class="service-img-wrap">
+      <!-- Replace src with your WordPress image URL -->
+      <img src="../d08089173c9ce533e80f96d660958a2f2b9dc386.jpg" alt="Ant Extermination" />
+    </div>
+    <h3 class="service-title">Ant Extermination</h3>
+    <p class="service-text">Ants Swarm Kitchens In Summer. They Get Into Food. They're Hard To Stop Alone. We Find The Source And Eliminate The Whole Colony.</p>
+    <a href="#" class="service-link">View More</a>
+    <div class="service-wave">
+      <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+        <path d="M 0 20 Q 25 45, 50 20 T 100 20 L 100 41 L 0 41 Z" fill="#ffffff" />
+        <path class="wave-stroke" d="M 0 20 Q 25 45, 50 20 T 100 20" fill="none" stroke="#ff1e00" stroke-width="2.5" vector-effect="non-scaling-stroke" />
+      </svg>
+    </div>
+  </div>
+
+</div>
